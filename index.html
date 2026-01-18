@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oxford MBA 面试策略报告 | 高阶准备路线图</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0e10;
+      --bg-2: #0f1418;
+      --text: #f2f2ef;
+      --muted: #b7bcc2;
+      --accent: #d5b56f;
+      --accent-2: #6fc1d5;
+      --line: rgba(255,255,255,0.08);
+      --glass: rgba(12, 14, 16, 0.6);
+      --shadow: 0 20px 60px rgba(0,0,0,0.35);
+      --radius: 18px;
+      --radius-lg: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background: radial-gradient(1200px 900px at 10% 10%, rgba(213,181,111,0.22), transparent 60%),
+                  radial-gradient(900px 800px at 90% 20%, rgba(111,193,213,0.18), transparent 60%),
+                  linear-gradient(180deg, #0a0b0d 0%, #0d1114 40%, #0b0d10 100%);
+      min-height: 100vh;
+      line-height: 1.6;
+      letter-spacing: 0.2px;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+      opacity: 0.35;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1180px, 92vw);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(18px);
+      background: rgba(10, 12, 14, 0.6);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-family: "Fraunces", serif;
+      letter-spacing: 0.6px;
+    }
+
+    .brand span {
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    .brand small {
+      font-size: 12px;
+      font-family: "Manrope", sans-serif;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      border-color: var(--line);
+      color: var(--text);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .hero {
+      padding: 90px 0 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-family: "Fraunces", serif;
+      font-size: clamp(32px, 5vw, 56px);
+      margin: 0 0 12px;
+      line-height: 1.1;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 24px;
+    }
+
+    .hero-card {
+      background: linear-gradient(160deg, rgba(18, 22, 26, 0.9), rgba(12, 14, 16, 0.6));
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+    }
+
+    .metric {
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.02);
+    }
+
+    .metric h3 {
+      margin: 0;
+      font-size: 22px;
+      color: var(--accent);
+      font-family: "Fraunces", serif;
+    }
+
+    .metric p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    section {
+      padding: 70px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-family: "Fraunces", serif;
+      font-size: clamp(24px, 4vw, 36px);
+    }
+
+    .section-title span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(13, 16, 20, 0.7);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(400px 200px at 10% 0%, rgba(213,181,111,0.15), transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .card:hover::after {
+      opacity: 1;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-family: "Fraunces", serif;
+      font-size: 20px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .tag {
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      background: rgba(255,255,255,0.03);
+    }
+
+    .question-controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.02);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(213,181,111,0.3);
+    }
+
+    .question-list {
+      margin-top: 18px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .question-item {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(255,255,255,0.02);
+    }
+
+    .accordion-item {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      margin-bottom: 12px;
+      background: rgba(255,255,255,0.02);
+      overflow: hidden;
+    }
+
+    .accordion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 18px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      padding: 0 18px;
+      color: var(--muted);
+    }
+
+    .accordion-item.open .accordion-content {
+      max-height: 220px;
+      padding-bottom: 16px;
+    }
+
+    .timeline-toggle {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .timeline-panel {
+      display: none;
+    }
+
+    .timeline-panel.active {
+      display: block;
+    }
+
+    .checklist {
+      display: grid;
+      gap: 10px;
+    }
+
+    .check {
+      padding: 10px 12px;
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      color: var(--muted);
+    }
+
+    .closing {
+      font-family: "Fraunces", serif;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      padding: 40px 0 80px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .nav { flex-direction: column; align-items: flex-start; }
+      .hero { padding-top: 60px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span>Oxford MBA 面试策略报告</span>
+        <small>高阶准备路线图 · 专业版</small>
+      </div>
+      <nav class="nav-links">
+        <a href="#summary">执行摘要</a>
+        <a href="#why">核心动机</a>
+        <a href="#story">叙事结构</a>
+        <a href="#leadership">领导力</a>
+        <a href="#questions">问题库</a>
+        <a href="#plan">准备计划</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero reveal">
+      <div>
+        <h1>面向牛津 Saïd MBA 面试的<br>高密度应对与呈现方案</h1>
+        <p>将分析报告转化为面试场景中的可执行叙事与信息结构，确保“目标清晰、证据可信、项目匹配、表达稳定”。</p>
+        <div class="tag-list">
+          <span class="tag">一年制高强度</span>
+          <span class="tag">全球视野</span>
+          <span class="tag">领导潜力</span>
+          <span class="tag">影响力导向</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-metrics">
+          <div class="metric">
+            <h3>4</h3>
+            <p>面试目标维度</p>
+          </div>
+          <div class="metric">
+            <h3>6</h3>
+            <p>关键故事类型</p>
+          </div>
+          <div class="metric">
+            <h3>3</h3>
+            <p>准备节奏阶段</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="summary" class="reveal">
+      <div class="section-title">
+        <h2>执行摘要 / 分析报告</h2>
+        <span>核心目标与风险提醒</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>面试目标</h3>
+          <p>证明你具备清晰职业目标、领导潜力、与 Oxford MBA 的契合度，以及高密度学习/一年的承压能力。</p>
+        </div>
+        <div class="card">
+          <h3>评估维度</h3>
+          <p>动机清晰度、职业规划逻辑、领导力与协作、价值观与影响力、沟通结构化、全球/跨文化视角。</p>
+        </div>
+        <div class="card">
+          <h3>成功方程</h3>
+          <p>明确目标 + 可信证据 + 与项目精准匹配 + 稳定自我认知。</p>
+        </div>
+        <div class="card">
+          <h3>高风险点</h3>
+          <p>故事空泛、动机不一致、职业目标跳跃、Why Oxford 模糊。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="reveal">
+      <div class="section-title">
+        <h2>关键问题地图</h2>
+        <span>Why MBA / Why Now / Why Oxford</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Why MBA</h3>
+          <p>能力差距、平台跃迁、视野与网络、加速职业转换。</p>
+        </div>
+        <div class="card">
+          <h3>Why Now</h3>
+          <p>机会窗口、当前角色天花板、已准备好利用一年制强度。</p>
+        </div>
+        <div class="card">
+          <h3>Why Oxford</h3>
+          <p>一年的高强度、牛津生态（学院体系、跨学科）、全球品牌与影响力、创业与社会影响导向。</p>
+        </div>
+        <div class="card">
+          <h3>避坑提醒</h3>
+          <p>只讲排名或城市，不提具体资源/课程/社群。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="reveal">
+      <div class="section-title">
+        <h2>个人叙事结构</h2>
+        <span>Story Architecture</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>三层结构</h3>
+          <p>背景与驱动 → 关键转折/选择 → 未来愿景与影响。</p>
+        </div>
+        <div class="card">
+          <h3>证据型叙事</h3>
+          <p>用数字、结果、团队规模、影响范围支持。</p>
+        </div>
+        <div class="card">
+          <h3>一分钟自我介绍公式</h3>
+          <p>过去（定位）→ 现在（成果）→ 未来（目标 + Why Oxford）。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="career" class="reveal">
+      <div class="section-title">
+        <h2>职业目标与路线图</h2>
+        <span>短中长期 + Plan B</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>短期目标</h3>
+          <p>明确岗位/行业/功能/地区，并与现有能力相连。</p>
+        </div>
+        <div class="card">
+          <h3>中期目标</h3>
+          <p>从执行到管理、从区域到全球。</p>
+        </div>
+        <div class="card">
+          <h3>长期目标</h3>
+          <p>影响力/创业/行业领导。</p>
+        </div>
+        <div class="card">
+          <h3>Plan B</h3>
+          <p>同一技能栈下的邻近路径。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership" class="reveal">
+      <div class="section-title">
+        <h2>领导力与影响力证据库</h2>
+        <span>STAR + Learning</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>STAR+L 结构</h3>
+          <p>Situation / Task / Action / Result / Learning。</p>
+          <div class="tag-list">
+            <span class="tag">结构化表达</span>
+            <span class="tag">证据可追溯</span>
+            <span class="tag">学习闭环</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>必备故事库</h3>
+          <div class="accordion">
+            <div class="accordion-item">
+              <div class="accordion-header">高压领导/关键交付</div>
+              <div class="accordion-content">在高压环境下承担负责人角色，聚焦交付与影响。</div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">冲突管理/跨部门协作</div>
+              <div class="accordion-content">处理冲突与利益对齐，提升团队协作效率。</div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">失败复盘/自我修正</div>
+              <div class="accordion-content">承认失误并展示复盘与纠偏能力。</div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">价值观与伦理决策</div>
+              <div class="accordion-content">在压力下做出正确选择，体现价值观。</div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">不确定性下的决策</div>
+              <div class="accordion-content">信息不全时的判断逻辑与风险管理。</div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">创新/创业/推动变革</div>
+              <div class="accordion-content">驱动创新或变革，展示主动性与影响力。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="questions" class="reveal">
+      <div class="section-title">
+        <h2>问题库（按主题筛选）</h2>
+        <span>点击切换主题</span>
+      </div>
+      <div class="question-controls">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="motivation">动机与契合</button>
+        <button class="filter-btn" data-filter="career">职业规划</button>
+        <button class="filter-btn" data-filter="leadership">领导力</button>
+        <button class="filter-btn" data-filter="conflict">冲突</button>
+        <button class="filter-btn" data-filter="failure">失败</button>
+        <button class="filter-btn" data-filter="ethics">伦理</button>
+        <button class="filter-btn" data-filter="analysis">分析</button>
+        <button class="filter-btn" data-filter="self">自我认知</button>
+        <button class="filter-btn" data-filter="global">跨文化</button>
+      </div>
+      <div class="question-list">
+        <div class="question-item" data-category="motivation">Why MBA? Why Oxford? Why now? 你为项目贡献什么？</div>
+        <div class="question-item" data-category="career">5年目标？如何从当前到目标？缺口如何补？</div>
+        <div class="question-item" data-category="leadership">最自豪的领导经历？如何影响他人？</div>
+        <div class="question-item" data-category="conflict">一次团队冲突的处理方式。</div>
+        <div class="question-item" data-category="failure">最失败的项目与学到的东西。</div>
+        <div class="question-item" data-category="ethics">在商业压力下如何做正确选择。</div>
+        <div class="question-item" data-category="analysis">一个业务问题如何拆解并给出建议。</div>
+        <div class="question-item" data-category="self">最大的盲点与修正。</div>
+        <div class="question-item" data-category="global">与不同文化协作的案例。</div>
+      </div>
+    </section>
+
+    <section id="case" class="reveal">
+      <div class="section-title">
+        <h2>业务分析题框架（Mini-case）</h2>
+        <span>结构化拆解</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>五步框架</h3>
+          <p>澄清问题 → 诊断驱动因素 → 选项比较 → 风险与建议 → 结论。</p>
+        </div>
+        <div class="card">
+          <h3>示例题</h3>
+          <p>某产品增长停滞，你如何判断优先级？</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="flow" class="reveal">
+      <div class="section-title">
+        <h2>面试流程与发问策略</h2>
+        <span>节奏设计与反问</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>流程</h3>
+          <p>破冰 → 简历深挖 → 行为问题 → 目标与契合 → 反问。</p>
+        </div>
+        <div class="card">
+          <h3>反问示例</h3>
+          <p>Oxford 1-year 强度下如何最大化学习曲线？</p>
+          <p>Saïd 的创业/影响力资源如何与我的目标对接？</p>
+          <p>学院体系带来的跨学科机会如何落地？</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="reveal">
+      <div class="section-title">
+        <h2>30/60/90 天准备计划</h2>
+        <span>节奏与状态管理</span>
+      </div>
+      <div class="timeline-toggle">
+        <button class="filter-btn active" data-plan="30">30 天</button>
+        <button class="filter-btn" data-plan="60">60 天</button>
+        <button class="filter-btn" data-plan="90">90 天</button>
+      </div>
+      <div class="timeline-panel active" data-panel="30">
+        <div class="card">30天：故事库搭建、Why MBA/Why Oxford 打磨、简历线索清洗。</div>
+      </div>
+      <div class="timeline-panel" data-panel="60">
+        <div class="card">60天：模拟面试、反馈迭代、案例结构训练。</div>
+      </div>
+      <div class="timeline-panel" data-panel="90">
+        <div class="card">90天：节奏管理、状态训练、压力下表达稳定。</div>
+      </div>
+    </section>
+
+    <section id="checklist" class="reveal">
+      <div class="section-title">
+        <h2>面试当日清单</h2>
+        <span>确保稳定输出</span>
+      </div>
+      <div class="checklist">
+        <div class="check">环境、设备、着装、精神状态、材料准备、时间控制。</div>
+      </div>
+    </section>
+
+    <section id="redflags" class="reveal">
+      <div class="section-title">
+        <h2>红旗与应对</h2>
+        <span>风险控制</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>红旗</h3>
+          <p>过度包装、空泛领导力、无法解释跳槽、目标不清。</p>
+        </div>
+        <div class="card">
+          <h3>应对</h3>
+          <p>用具体证据、承认不足、强调学习曲线与计划。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="closing" class="reveal">
+      <div class="section-title">
+        <h2>结束陈述</h2>
+        <span>2-3句高质量收尾</span>
+      </div>
+      <div class="card closing">
+        <p>我清楚自己的职业目标与能力差距，MBA 是我完成跃迁的关键路径。</p>
+        <p>Oxford Saïd 的一年制强度、学院体系与全球资源能够精准支持我的成长。</p>
+        <p>我愿意用持续学习与可衡量的成果回馈项目与社群。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    本页面为 Oxford Saïd MBA 面试准备分析报告可视化版本，内容已转化为结构化的面试表达与准备流程。
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.18 });
+
+    reveals.forEach(el => observer.observe(el));
+
+    document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn[data-filter]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.question-item').forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    document.querySelectorAll('.accordion-item').forEach(item => {
+      const header = item.querySelector('.accordion-header');
+      header.addEventListener('click', () => {
+        item.classList.toggle('open');
+      });
+    });
+
+    document.querySelectorAll('.filter-btn[data-plan]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn[data-plan]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const plan = btn.dataset.plan;
+        document.querySelectorAll('.timeline-panel').forEach(panel => {
+          panel.classList.toggle('active', panel.dataset.panel === plan);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
